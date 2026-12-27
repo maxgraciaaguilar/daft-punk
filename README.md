@@ -1,4 +1,4 @@
-Daft Punk Helmets
+### Daft Punk Helmets
 
 Full-scale, wearable replicas of both Daft Punk helmets, with hand-finished 3D-printed shells, vacuum-formed tinted visors, and battery-powered LED displays.
 
