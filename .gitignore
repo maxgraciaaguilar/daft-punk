@@ -1,0 +1,22 @@
+# macOS and editor clutter
+.DS_Store
+.vscode/
+*.swp
+
+# Claude Code working files
+.claude/
+
+# Arduino build output
+build/
+*.elf
+*.hex
+*.uf2
+
+# Downloaded 3D models (READMEs and licenses stay, they link to the originals)
+models/*/files/
+models/*/images/
+
+# Large or downloaded files
+print-files/
+videos/
+reference/
