@@ -18,4 +18,4 @@ Firmware is in [`code/`](code), and links to the models are in [`models/`](model
 
 Helmet models by [Nathan720](https://www.thingiverse.com/thing:7187485) and glove models by [KingHelps](https://www.thingiverse.com/thing:177614) on Thingiverse. This is an unofficial fan project, not affiliated with Daft Punk.
 
-[Watch my compilation video!] (https://www.linkedin.com/feed/update/urn:li:activity:7527538068032204801/)
+[Watch my compilation video!](https://www.linkedin.com/feed/update/urn:li:activity:7527538068032204801/)
